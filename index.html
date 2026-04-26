@@ -1,1 +1,148 @@
-test
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Interactive Indian Constitution Explorer</title>
+      <script src="https://cdn.tailwindcss.com"></script>
+      <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+      <style>
+                @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Martel:wght@400;700&display=swap');
+                :root { --primary: #FF9933; --secondary: #128807; --accent: #000080; }
+                body { font-family: 'Poppins', sans-serif; background-color: #f8fafc; }
+                .hindi { font-family: 'Martel', serif; }
+                .gradient-bg { background: linear-gradient(135deg, #FF9933 0%, #ffffff 50%, #128807 100%); }
+            </style>
+  </head>
+  <body>
+        <nav class="bg-white shadow-lg sticky top-0 z-50">
+                  <div class="max-w-7xl mx-auto px-4 py-3 flex justify-between items-center">
+                                <div class="flex items-center space-x-2">
+                                                  <div class="w-10 h-10 rounded-full bg-blue-800 flex items-center justify-center text-white font-bold">IN</div>div>
+                                                  <div>
+                                                                        <h1 class="text-xl font-bold text-gray-800 leading-tight">Bharat Samvidhan</h1>h1>
+                                                                        <p class="text-xs text-gray-500">Interactive Constitution Explorer</p>p>
+                                                  </div>
+                                </div>
+                                <div class="hidden md:flex space-x-6 text-sm font-medium">
+                                                  <a href="#" class="text-orange-600 border-b-2 border-orange-600">Home</a>a>
+                                                  <a href="#" class="hover:text-orange-600 transition">Preamble</a>a>
+                                                  <a href="#" class="hover:text-orange-600 transition">Articles</a>a>
+                                                  <a href="#" class="hover:text-orange-600 transition">Schedules</a>a>
+                                </div>
+                  </div>
+        </nav>nav>
+        <header class="gradient-bg py-16 px-4 text-center">
+                  <h2 class="text-4xl md:text-5xl font-extrabold text-blue-900 mb-4">Explore the Spirit of India</h2>h2>
+                  <p class="text-lg text-gray-700 max-w-2xl mx-auto mb-8">Access all 448 articles with simple explanations and Hindi translations. Empowering every citizen with knowledge.</p>p>
+                  <div class="max-w-md mx-auto relative">
+                                <input type="text" placeholder="Search articles (e.g., Article 21, Right to Education)..." class="w-full px-6 py-4 rounded-full shadow-xl border-none focus:ring-2 focus:ring-orange-400">
+                                <button class="absolute right-3 top-3 bg-blue-800 text-white p-2 rounded-full hover:bg-blue-900 transition">
+                                                  <i class="fas fa-search px-2"></i>i>
+                                </button>button>
+                  </div>
+        </header>header>
+        <main class="max-w-7xl mx-auto px-4 py-12">
+                  <div class="grid md:grid-cols-3 gap-8">
+                                <div class="md:col-span-2 space-y-6">
+                                                  <div class="bg-white rounded-2xl shadow-sm border border-gray-100 p-8">
+                                                                        <div class="flex justify-between items-start mb-6">
+                                                                                                  <div>
+                                                                                                                                <span class="bg-orange-100 text-orange-700 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider">Fundamental Rights</span>span>
+                                                                                                                                <h3 class="text-2xl font-bold text-gray-900 mt-2">Article 21: Protection of Life and Personal Liberty</h3>h3>
+                                                                                                    </div>
+                                                                                                  <button class="text-blue-800 hover:text-blue-600"><i class="far fa-bookmark text-xl"></i>i></button>button>
+                                                                        </div>
+
+                                                                        <div class="space-y-6">
+                                                                                                  <div class="border-l-4 border-orange-400 pl-4 py-1 italic text-gray-700">
+                                                                                                                                "No person shall be deprived of his life or personal liberty except according to procedure established by law."
+                                                                                                    </div>
+
+                                                                                                  <div>
+                                                                                                                                <h4 class="font-bold text-gray-800 mb-2 flex items-center">
+                                                                                                                                                                  <i class="fas fa-lightbulb text-yellow-500 mr-2"></i>i> Simple Explanation
+                                                                                                                                  </h4>h4>
+                                                                                                                                <p class="text-gray-600">This is the most important article. It means the government cannot take away your life or your freedom without a proper legal process that is fair and just.</p>p>
+                                                                                                    </div>
+
+                                                                                                  <div class="bg-green-50 p-6 rounded-xl border border-green-100">
+                                                                                                                                <h4 class="font-bold text-secondary mb-2 flex items-center hindi">
+                                                                                                                                                                  <i class="fas fa-language mr-2"></i>i> Hindi Translation
+                                                                                                                                  </h4>h4>
+                                                                                                                                <p class="text-gray-700 hindi leading-relaxed">"Kisi bhi vyakti ko uske pran ya daihik swatantrata se vidhi dwara sthapit prakriya ke anusar hi vanchit kiya jayega, anyatha nahi."</p>p>
+                                                                                                    </div>
+                                                                        </div>
+                                                  </div>
+                                                  <div class="grid grid-cols-2 gap-4">
+                                                                        <button class="bg-white p-4 rounded-xl shadow-sm border border-gray-100 flex items-center justify-center space-x-2 hover:bg-gray-50 transition">
+                                                                                                  <i class="fas fa-arrow-left text-gray-400"></i>i>
+                                                                                                  <span class="text-gray-600 font-medium">Previous Article</span>span>
+                                                                        </button>button>
+                                                                        <button class="bg-white p-4 rounded-xl shadow-sm border border-gray-100 flex items-center justify-center space-x-2 hover:bg-gray-50 transition text-orange-600 font-bold">
+                                                                                                  <span class="text-orange-600 font-medium">Next Article</span>span>
+                                                                                                  <i class="fas fa-arrow-right"></i>i>
+                                                                        </button>button>
+                                                  </div>
+                                </div>
+
+                                <div class="space-y-6">
+                                                  <div class="bg-blue-900 rounded-2xl p-6 text-white shadow-lg">
+                                                                        <h4 class="text-lg font-bold mb-4 border-b border-blue-800 pb-2">Structure of Samvidhan</h4>h4>
+                                                                        <ul class="space-y-4 text-sm opacity-90">
+                                                                                                  <li class="flex justify-between items-center">
+                                                                                                                                <span>Total Articles</span>
+                                                                                                    <span class="font-bold bg-blue-800 px-2 py-1 rounded">448</span>
+                                                                                                  </li>li>
+                                                                                                <li class="flex justify-between items-center">
+                                                                                                    <span>Parts</span>
+                                                                                                    <span class="font-bold bg-blue-800 px-2 py-1 rounded">25</span>
+                                                                                                </li>li>
+                                                                                                <li class="flex justify-between items-center">
+                                                                                                    <span>Schedules</span>
+                                                                                                    <span class="font-bold bg-blue-800 px-2 py-1 rounded">12</span>
+                                                                                                </li>li>
+                                                                                                <li class="flex justify-between items-center">
+                                                                                                    <span>Amendments</span>
+                                                                                                    <span class="font-bold bg-blue-800 px-2 py-1 rounded">105</span>
+                                                                                                </li>li>
+                                                                        </ul>ul>
+                                                  </div>
+                                </div>
+                  </div>
+        </main>main>
+      <footer class="bg-gray-900 text-white py-12 px-4 mt-12 border-t-4 border-orange-500">
+              <div class="max-w-7xl mx-auto grid md:grid-cols-3 gap-8">
+                          <div>
+                                          <h3 class="text-xl font-bold mb-4">Bharat Samvidhan</h3>h3>
+                                          <p class="text-gray-400 text-sm leading-relaxed">Dedicated to the citizens of India. Built to make the legal framework of our nation accessible to all, from students to elders.</p>p>
+                          </div>
+                          <div>
+                                          <h4 class="font-bold mb-4">Useful Links</h4>h4>
+                                          <ul class="text-gray-400 text-sm space-y-2">
+                                                              <li><a href="#" class="hover:text-orange-400 transition">Official PDF (English)</a>a></li>
+                                                              <li><a href="#" class="hover:text-orange-400 transition">Official PDF (Hindi)</a>a></li>
+                                                              <li><a href="#" class="hover:text-orange-400 transition">Legislative Department</a>a></li>
+                                          </ul>ul>
+                          </div>
+                          <div>
+                                          <h4 class="font-bold mb-4">Spread Awareness</h4>h4>
+                                          <div class="flex space-x-4">
+                                                              <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-blue-600 transition"><i class="fab fa-twitter"></i>i></a>a>
+                                                              <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-green-600 transition"><i class="fab fa-whatsapp"></i>i></a>a>
+                                                              <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-blue-800 transition"><i class="fab fa-facebook-f"></i>i></a>a>
+                                          </div>
+                          </div>
+              </div>
+              <div class="text-center mt-12 pt-8 border-t border-gray-800 text-gray-500 text-xs">
+                          (c) 2026 Bharat Samvidhan Explorer. Free for all Indians. Jai Hind!
+              </div>
+      </footer>footer>
+  </body>
+</html>html>
+</li></li></span></span>
+                                                                                                  </div>
+                                                  </div>
+  </body>
+      </style></title>
+  </head>
